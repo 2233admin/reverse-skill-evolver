@@ -49,8 +49,23 @@ work/
 # Build artifacts
 burp-mcp-full/build/classes/
 burp-mcp-full/build/libs/
+burp-mcp-full/build/reports/
+burp-mcp-full/build/resources/
+burp-mcp-full/build/tmp/
+burp-mcp-full/build/test-results/
+burp-mcp-full/build/publications/
+burp-mcp-full/.gradle/
 burp-mcp-full/lib/
 *.class
 *.jar
 !burp-mcp-full/build/libs/burp-mcp-full.jar
 BOOTSTRAP.md
+
+# Overnight/autoplan scratch and run outputs
+candidate-runs/
+.gstack/tmp/
+.night/
+
+# Agent runtime state (per-machine, not distributable)
+.pi-glla/
+
