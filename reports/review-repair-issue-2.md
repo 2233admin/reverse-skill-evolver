@@ -25,3 +25,11 @@
 The Java Gradle gate was not run: this checkout has no `gradlew`/`gradlew.bat` or wrapper JAR, and the host's standalone Gradle command was unavailable in the earlier environment check. The project config targets Java 21; the available JDK is 25. No compile/test result is claimed for Java.
 
 Live OMP/model and MCP calls were not made. Issue #2 records that `idalib-mcp` is not installed; no service was launched and no live-server result is claimed.
+
+## Follow-up bugfix — 2026-10-11
+
+- The Windows serialized-command limit check now runs only on Windows. Before the fix, a 20,000-quote proposal was rejected on a simulated Linux platform because Windows quoting expanded it past 32,767 UTF-16 units; after the fix, the same run completed and retained the proposal.
+- `python -m pytest -q tests/test_evolution_optimizer.py`: 13 passed.
+- `python -m pytest -q`: 153 passed, 1 skipped.
+- `python -m reverse_skill --version`: exit 0, `reverse-skill, version 1.1.1`.
+- The repository-required `cargo test --workspace --no-fail-fast` could not run: no `Cargo.toml` exists in this repository or its parents. The Java Gradle gate remains unrun as noted above.
