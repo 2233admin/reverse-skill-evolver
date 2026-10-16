@@ -1,0 +1,135 @@
+{
+  "repo": "2233admin/reverse-skill-evolver",
+  "source_sha": "53010b3d5591f78333062fe8056782ed769f4a7d",
+  "issues": {
+    "overview": {
+      "url": "https://github.com/2233admin/reverse-skill-evolver/issues/32",
+      "created": true,
+      "attached": false,
+      "id": "I_kwDOSpQyO88AAAABWuHbdQ",
+      "number": 32,
+      "title": "[UX] 整合首次上手、诊断与故障恢复的逐项修复",
+      "state": "OPEN",
+      "remote_verified": true
+    },
+    "ux01": {
+      "url": "https://github.com/2233admin/reverse-skill-evolver/issues/33",
+      "created": true,
+      "attached": true,
+      "id": "I_kwDOSpQyO88AAAABWuHeAg",
+      "number": 33,
+      "title": "[UX/P1] 保留 open 命令的显式超时设置",
+      "state": "OPEN",
+      "remote_verified": true
+    },
+    "ux02": {
+      "url": "https://github.com/2233admin/reverse-skill-evolver/issues/34",
+      "created": true,
+      "attached": true,
+      "id": "I_kwDOSpQyO88AAAABWuHhZQ",
+      "number": 34,
+      "title": "[UX/P1] 让 doctor 在离线时保留诊断并给出恢复动作",
+      "state": "OPEN",
+      "remote_verified": true
+    },
+    "ux04": {
+      "url": "https://github.com/2233admin/reverse-skill-evolver/issues/35",
+      "created": true,
+      "attached": true,
+      "id": "I_kwDOSpQyO88AAAABWuHlHw",
+      "number": 35,
+      "title": "[UX/P1] 恢复 Burp bridge 连接并正确标记工具失败",
+      "state": "OPEN",
+      "remote_verified": true,
+      "covers": [
+        "UX-04",
+        "UX-13"
+      ]
+    },
+    "ux09": {
+      "url": "https://github.com/2233admin/reverse-skill-evolver/issues/36",
+      "created": true,
+      "attached": true,
+      "id": "I_kwDOSpQyO88AAAABWuH-7w",
+      "number": 36,
+      "title": "[UX/P2] 明示 evolve 预算与进度并保留中断结果",
+      "state": "OPEN",
+      "remote_verified": true,
+      "covers": [
+        "UX-09",
+        "UX-12"
+      ]
+    },
+    "ux07": {
+      "url": "https://github.com/2233admin/reverse-skill-evolver/issues/37",
+      "created": true,
+      "attached": true,
+      "id": "I_kwDOSpQyO88AAAABWuICQg",
+      "number": 37,
+      "title": "[UX/P2] 说明 start 端口与根 URL 的使用关系",
+      "state": "OPEN",
+      "remote_verified": true
+    },
+    "ux10": {
+      "url": "https://github.com/2233admin/reverse-skill-evolver/issues/38",
+      "created": true,
+      "attached": true,
+      "id": "I_kwDOSpQyO88AAAABWuIGHw",
+      "number": 38,
+      "title": "[UX/P2] 恢复乱码的经验索引并核对引用",
+      "state": "OPEN",
+      "remote_verified": true
+    },
+    "ux05_06": {
+      "url": "https://github.com/2233admin/reverse-skill-evolver/issues/39",
+      "created": true,
+      "attached": true,
+      "id": "I_kwDOSpQyO88AAAABWuIKgQ",
+      "number": 39,
+      "title": "[UX/P2] 整合首次上手流程并明确接入配置边界",
+      "state": "OPEN",
+      "blocked_by": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        40
+      ],
+      "remote_verified": true
+    },
+    "ux11_14": {
+      "number": 40,
+      "url": "https://github.com/2233admin/reverse-skill-evolver/issues/40",
+      "created": true,
+      "attached": true,
+      "id": "I_kwDOSpQyO88AAAABWuTHDg",
+      "title": "[UX/P1] 限定 IDA 服务清理范围并保留启动失败诊断",
+      "state": "OPEN",
+      "covers": [
+        "UX-11",
+        "UX-14"
+      ],
+      "remote_verified": true
+    }
+  },
+  "verified_at": "2026-10-12T20:25:14.977870+00:00",
+  "verification": {
+    "issue_count": 9,
+    "sub_issue_count": 8,
+    "dependency_edge_count": 6,
+    "titles_bodies_labels_states_checked": true,
+    "native_order_checked": true,
+    "implementation_started": false
+  },
+  "order": [
+    40,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ]
+}
